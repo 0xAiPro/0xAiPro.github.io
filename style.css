@@ -264,6 +264,11 @@ body {
     letter-spacing: 8px;
 }
 
+.subtitle-inner {
+    display: inline-block;
+    white-space: nowrap;
+}
+
 .bracket {
     color: var(--magenta);
 }
